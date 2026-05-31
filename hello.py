@@ -1,0 +1,1 @@
+print("hi guys this is the first program wich is going to push into github")
